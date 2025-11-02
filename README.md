@@ -58,9 +58,5 @@ We measured **execution time**, **memory usage**, and **path optimality** on bot
 | **Figure 3. Path Accuracy** | Dijkstra and A\* return optimal paths; BFS can be 30–40% longer in weighted graphs. |
 | **Figure 4. Hardware Comparison** | Ryzen 7 outperforms Colab on large graphs, but both perform similarly on small ones. |
 
-*(Add your graph images under a `/figures/` folder and embed them below)*  
 
 Example:
-```markdown
-![Execution Time Graph](figures/time_vs_nodes.png)
-![Memory Usage Graph](figures/memory_usage.png)
