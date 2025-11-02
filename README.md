@@ -1,4 +1,4 @@
-# 🧭 Comparative Analysis of Shortest Path Algorithms Across Hardware Platforms
+# Comparative Analysis of Shortest Path Algorithms Across Hardware Platforms
 
 **Author:** Jacob Valenzuela  
 **Date:** September 2025  
@@ -11,7 +11,7 @@ We measured **execution time**, **memory usage**, and **path optimality** on bot
 
 ---
 
-## ⚙️ Methods
+##  Methods
 
 ### Graph Types
 - Synthetic random graphs (Erdős–Rényi model).  
@@ -19,8 +19,8 @@ We measured **execution time**, **memory usage**, and **path optimality** on bot
 - Dynamic weighted graphs with variable edge costs.  
 
 ### Hardware Platforms
-- 🖥 **Ryzen 7 3700X Desktop**, 32 GB RAM  
-- ☁️ **Google Colab**, 2 vCPUs, 12 GB RAM  
+-  **Ryzen 7 3700X Desktop**, 32 GB RAM  
+-  **Google Colab**, 2 vCPUs, 12 GB RAM  
 
 ### Software Environment
 - Python 3.13  
@@ -33,23 +33,23 @@ We measured **execution time**, **memory usage**, and **path optimality** on bot
 
 | Algorithm | Speed | Accuracy | Memory | Ideal Use Case |
 |------------|--------|-----------|---------|----------------|
-| **BFS** | ⭐ Fastest | ❌ Poor on weighted graphs | ✅ Low | Unweighted social graphs or connectivity tests |
-| **Dijkstra** | ⚡ Excellent | ✅ Accurate | ✅ Moderate | Real-world navigation and routing |
-| **A\*** | ⚡ Excellent | ✅ Optimal | ✅ Moderate | Large sparse networks (slightly faster than Dijkstra) |
-| **Bellman-Ford** | 🐢 Slow | ✅ Accurate | ❌ High | Graphs with negative edge weights |
+| **BFS** | Fastest | Poor on weighted graphs | Low | Unweighted social graphs or connectivity tests |
+| **Dijkstra** | Excellent | Accurate | Moderate | Real-world navigation and routing |
+| **A\*** | Excellent | Optimal | Moderate | Large sparse networks (slightly faster than Dijkstra) |
+| **Bellman-Ford** | Slow | Accurate | High | Graphs with negative edge weights |
 
 ---
 
-## 💻 Hardware Comparison
+## Hardware Comparison
 
 | Platform | Speed | Memory | Notes |
 |-----------|--------|--------|-------|
-| **Ryzen 7 Desktop** | 🏎️ Fastest overall | More efficient on large graphs | Higher RAM & CPU clock speed |
-| **Google Colab** | ⚙️ Slower | Limited by 12 GB memory | Cloud-based, easy to scale |
+| **Ryzen 7 Desktop** | Fastest overall | More efficient on large graphs | Higher RAM & CPU clock speed |
+| **Google Colab** | Slower | Limited by 12 GB memory | Cloud-based, easy to scale |
 
 ---
 
-## 📈 Example Graphs
+## Example Graphs
 
 | Figure | Description |
 |---------|-------------|
