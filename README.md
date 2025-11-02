@@ -5,7 +5,7 @@
 
 ---
 
-## 📖 Overview
+## Overview
 This research investigates the real-world performance of classic shortest-path algorithms — **Bellman-Ford**, **Dijkstra**, **A\***, and **BFS** — across different hardware environments.  
 We measured **execution time**, **memory usage**, and **path optimality** on both **synthetic random graphs** and **real-world road networks** (via OpenStreetMap).
 
@@ -29,7 +29,7 @@ We measured **execution time**, **memory usage**, and **path optimality** on bot
 
 ---
 
-## 📊 Results Summary
+## Results Summary
 
 | Algorithm | Speed | Accuracy | Memory | Ideal Use Case |
 |------------|--------|-----------|---------|----------------|
